@@ -1,0 +1,61 @@
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    font-family: 'Calibri';
+    font-weight: normal;
+}
+
+body {
+    padding: 0;
+    margin: 0;
+    background: linear-gradient(to right, rgb(136, 149, 234), #4567d6, rgb(5, 61, 245));
+}
+
+.calculator-grid {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh;
+    grid-template-columns: repeat(4, 80px); 
+    grid-template-rows: minmax(70px, auto) repeat(5, 45px); 
+    gap: 3px; 
+}
+
+.calculator-grid > button {
+    cursor: pointer;
+    font-size: 1.5rem; 
+    border: 2px solid rgba(8, 0, 1, 0);
+    outline: none;
+    background-color: rgba(251, 233, 233, 0.75);
+    padding: 0; 
+}
+
+.calculator-grid > button:hover {
+    background-color: #ffffffe6;
+}
+
+.span-two {
+    grid-column: span 2;
+}
+
+.output {
+    grid-column: 1 / -1;
+    background-color: rgba(55, 53, 53, 0.75);
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    flex-direction: column;
+    padding: 5px; 
+    word-wrap: break-word;
+    word-break: break-all;
+}
+
+.output .previous-operand {
+    color: rgba(240, 141, 141, 0.75);
+    font-size: 1rem; 
+}
+
+.output .current-operand {
+    color: white;
+    font-size: 2rem; 
+}
